@@ -3,9 +3,9 @@
 LSPosed module for **Blue Archive** (蔚蓝档案 / ブルアカ), intended for local testing, learning and personal research only.
 
 - **Package**: `io.github.wooumj.azusaba`
-- **Version**: 5.2.5 (`versionCode 525`)
+- **Version**: 5.2.6 (`versionCode 526`)
 - **Source code**: https://github.com/WOOUMJ/AzusaBA
-- **Releases**: https://github.com/WOOUMJ/AzusaBA/releases
+- **Releases**: https://github.com/Xposed-Modules-Repo/io.github.wooumj.azusaba/releases
 - **QQ group**: `1075743841`
 - **Website**: https://白洲梓.top
 
