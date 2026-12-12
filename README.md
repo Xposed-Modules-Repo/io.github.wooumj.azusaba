@@ -1,5 +1,7 @@
-# AzusaBA
 **简体中文** | [English](README_EN.md)
+
+# AzusaBA
+
 适用于 **Blue Archive**（蔚蓝档案 / ブルアカ）的 LSPosed 模块，仅供本地测试、学习和个人研究使用。
 
 - **包名**：`io.github.wooumj.azusaba`
