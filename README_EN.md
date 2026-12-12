@@ -1,3 +1,5 @@
+**English** | [简体中文](README.md)
+
 # AzusaBA
 
 LSPosed module for **Blue Archive** (蔚蓝档案 / ブルアカ), intended for local testing, learning and personal research only.
